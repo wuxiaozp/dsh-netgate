@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.0 — 2026-12-14
+
+- 支持 DSH 0.3.x：`engines.dsh` 从 `>=0.2.1-rc.2 <0.3.0-0` 放宽到 `>=0.2.1-rc.2 <0.4.0-0`。
+  DSH 0.3.0 起会直接跳过版本不匹配的 bundle，表现为插件整块不加载（胶囊、面板都不出现）。
+  已装 0.3.1 的用户升级 DSH 后就是这个现象。
+- 修复 0.3 的工具列表读取：`tools.view(scope)` 与 `restrictableNames` 已移除，改为按
+  `tools.names(scope).restrictable` / `tools.visible(scope)` 读取；0.2.x 宿主仍回退到 `view()`。
+  这一条不改的话，即使放开了 `engines`，关闭联网时 `web_search` / `web_fetch` 也不会被移除。
+- `restrict({ deny })` 不再依赖「可限制名单」预过滤：0.3 起 `deny` 可以点名尚未注册的工具。
+- 修复联网开启时仍注册一次空 `deny` 限制的问题。
+- 自检（`$DSH_HOME/dsh-go/web-toggle.selftest`）同步改用新 API。
+
 ## 0.3.1 — 2026-11-19
 
 - 面板版本号改为读取 `package.json`，不再写死。

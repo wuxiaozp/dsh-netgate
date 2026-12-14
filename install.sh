@@ -13,7 +13,8 @@ PLUGINS=$DSH_HOME/dsh-go/plugins
 DEST=$PLUGINS/dsh-netgate
 GUARD=$DSH_HOME/dsh-go/netguard
 
-echo "网闸 · 基础版 (dsh-netgate 0.3.0)"
+VERSION=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$HERE/package.json" 2>/dev/null | head -n 1)
+echo "网闸 · 基础版 (dsh-netgate ${VERSION:-unknown})"
 echo "DSH_HOME=$DSH_HOME"
 
 if [ "$HERE" = "$DEST" ]; then
