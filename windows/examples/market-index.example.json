@@ -36,12 +36,12 @@
     {
       "name": "dsh-netgate-win",
       "title": {
-        "zh": "网闸 · Windows 基础版",
-        "en": "NetGate · Windows Basic"
+        "zh": "网闸 · Windows 版",
+        "en": "NetGate for Windows"
       },
       "description": {
-        "zh": "输入框上方一键切换：断网时对新会话移除 web 搜索与网页抓取，并拒绝 bash / pwsh 里的联网命令；本地编辑通常照常；编译、装包等需要联网的步骤可能失败。",
-        "en": "One switch above the composer: while offline it removes web search and fetch from new sessions and refuses networked shell commands, while local edits usually keep working; builds and installs that need the network may fail."
+        "zh": "输入框上方一键切换：断网时对新会话移除 web 搜索与网页抓取，并拒绝 bash / pwsh 里的联网命令；本地读写、编译与测试照常。",
+        "en": "One switch above the composer: while offline it removes web search and fetch from new sessions and refuses networked shell commands, while local edits, builds and tests keep working."
       },
       "author": "wuxiaozp",
       "homepage": "https://github.com/wuxiaozp/dsh-netgate/tree/main/windows#readme",
@@ -65,7 +65,7 @@
       },
       "versions": [
         {
-          "version": "0.1.9",
+          "version": "0.1.10",
           "publishTimestamp": 1795000000,
           "source": {
             "type": "git",
@@ -74,7 +74,7 @@
             "path": "windows"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           }
         }
       ]

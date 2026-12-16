@@ -7,7 +7,18 @@
 - 断网时移除 `web_search` / `web_fetch`，并拒绝 shell 里的联网命令（回环地址放行）；
 - 状态持久化到 `$DSH_HOME/netgate-win/state.json`（严格模式为临时状态，重启自动关闭）。
 
-实现说明与限制见 [docs/DETAIL.md](docs/DETAIL.md)；与手机端的差异（含版本号为什么不同）见仓库根 README 的「两版差异」。
+实现说明与限制见 [docs/DETAIL.md](docs/DETAIL.md)。
+
+## DSH 0.3.x 兼容改写（0.1.10）
+
+本目录是基于上游 `dsh-netgate-win@0.1.9`（`windows/` 目录，commit `2e3db3dc3f198941ce1af05049b778b95d927250`）的兼容改写版：
+
+- `engines.dsh` 从 `>=0.2.1-rc.2 <0.3.0-0` 放宽为 `>=0.2.1-rc.2 <0.4.0-0`。
+  DSH 0.3.0 起会跳过 `engines.dsh` 不满足的 bundle，这正是 0.1.9 在 0.3.x 上整块不加载的原因。
+- 包版本记为 `0.1.10`，与上游已发布的 `0.1.9` 区分。
+- 对照 DSH `0.3.0-rc.3` 复核了插件使用的扩展点，并在 0.3.0-rc.3 上做了加载与行为验证；记录见 [PATCH-NOTES.md](PATCH-NOTES.md)。
+
+> 这是第三方兼容改写，不是上游官方发布；原插件作者为 wuxiaozp。断网行为与上游 0.1.9 一致。
 
 ## 使用授权
 
