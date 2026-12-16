@@ -1,6 +1,6 @@
-# dsh-netgate-win 0.1.10 — DSH 0.3.x 兼容改写记录
+# dsh-netgate-win 0.1.10 — DSH 0.3.x 兼容更新记录
 
-## 上游基准
+## 基准版本
 
 - 仓库：<https://github.com/wuxiaozp/dsh-netgate>
 - 子目录：`windows/`
@@ -93,5 +93,5 @@ DSH 的检查调用的是 `semver.satisfies(runtime, range, { includePrerelease:
 - 没有在 DSH 0.2.x 上重跑本次改写版；范围保留了原下限是基于上述 API 复核与手机端 0.4.0
   同时声明 0.2.x/0.3.x 的先例。本次实际运行验证的是 0.3.0-rc.3。
 - 没有重启应用做冷启动测试；“断网后新建的子代理”没有单独创建验证，走的是本次已验证的
-  同一个 `restrictAgent()`。持久化文件位置与写入行为保持上游设计。
-- 以上是本地兼容改写与验证，不涉及把改写版发布到任何公共索引或注册表。
+  同一个 `restrictAgent()`。持久化文件位置与写入行为保持原设计。
+- 以上是 0.1.10 的兼容更新与验证记录。
