@@ -40,8 +40,8 @@
         "en": "NetGate · Phone Basic"
       },
       "description": {
-        "zh": "手机端（dsh-go）：移除联网搜索与网页抓取，命令守卫 + 进程级断网，本地编辑通常照常，编译/装包等联网步骤可能失败。电脑端是另一个包 dsh-netgate-win 0.1.9，两个版本号独立、不能互相安装；Windows 端没有进程级断网。",
-        "en": "Phone (dsh-go): removes web search/fetch, guards shell commands and blocks the network at the process level; local editing usually keeps working; networked builds may fail. The Windows build is a separate package (dsh-netgate-win 0.1.9) without process-level blocking."
+        "zh": "手机端（dsh-go）：移除联网搜索与网页抓取，命令守卫 + 进程级断网，本地编辑通常照常，编译/装包等联网步骤可能失败。电脑端是另一个包 dsh-netgate-win 0.1.10，两个版本号独立、不能互相安装；Windows 端没有进程级断网。",
+        "en": "Phone (dsh-go): removes web search/fetch, guards shell commands and blocks the network at the process level; local editing usually keeps working; networked builds may fail. The Windows build is a separate package (dsh-netgate-win 0.1.10) without process-level blocking."
       },
       "author": "wuxiaozp",
       "homepage": "https://github.com/wuxiaozp/dsh-netgate#readme",
@@ -120,6 +120,19 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.1.10",
+          "publishTimestamp": 1797418402,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wuxiaozp/dsh-netgate",
+            "commit": "84cb70e7c2783a40762683e490a119caff41f0aa",
+            "path": "windows"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "0.1.9",
           "publishTimestamp": 1795000000,
