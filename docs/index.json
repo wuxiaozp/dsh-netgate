@@ -122,11 +122,11 @@
       "versions": [
         {
           "version": "0.1.10",
-          "publishTimestamp": 1797418402,
+          "publishTimestamp": 1797418787,
           "source": {
             "type": "git",
             "url": "https://github.com/wuxiaozp/dsh-netgate",
-            "commit": "84cb70e7c2783a40762683e490a119caff41f0aa",
+            "commit": "818aeecaa2e5f0ceb447df8a5bb38f622979d891",
             "path": "windows"
           },
           "engines": {
