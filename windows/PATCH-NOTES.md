@@ -34,7 +34,7 @@ DSH 的检查调用的是 `semver.satisfies(runtime, range, { includePrerelease:
 
 | 文件 | 改动 |
 |---|---|
-| `package.json` | `version` `0.1.9` → `0.1.10`；`engines.dsh` → `>=0.2.1-rc.2 <0.4.0-0`；描述补充“DSH 0.3.x 兼容改写版”和更准确的本地/联网步骤说明 |
+| `package.json` | `version` `0.1.9` → `0.1.10`；`engines.dsh` → `>=0.2.1-rc.2 <0.4.0-0`；描述补充“支持 DSH 0.3.x”和更准确的本地/联网步骤说明 |
 | `README.md` | 补上 DSH 0.3.x 兼容说明与来源声明 |
 | `examples/market-index.example.json` | 示例中的版本、`engines.dsh` 与包保持一致 |
 | `PATCH-NOTES.md` | 本文件（新增） |
@@ -69,7 +69,7 @@ DSH 的检查调用的是 `semver.satisfies(runtime, range, { includePrerelease:
 通过 `plugin_manager install_bundle` 从本地目录安装，结果 `application: "applied"`，
 `warnings: []`，安装版本 `0.1.10`。
 
-1. **清单兼容检查**：改写后的清单交给 DSH 的 `evaluatePluginCompatibility()` 返回
+1. **清单兼容检查**：更新后的清单交给 DSH 的 `evaluatePluginCompatibility()` 返回
    `undefined`（无不满足要求）。
 2. **Host 与客户端都加载**：profile 的 `dsh.profile.bundles` 出现 `dsh-netgate-win`；
    `cordis_inspect` 的 Client `Slots.listSubTree` 显示 `conversation.input.dock` 的
@@ -90,7 +90,7 @@ DSH 的检查调用的是 `semver.satisfies(runtime, range, { includePrerelease:
 
 ## 没有单独验证的部分
 
-- 没有在 DSH 0.2.x 上重跑本次改写版；范围保留了原下限是基于上述 API 复核与手机端 0.4.0
+- 没有在 DSH 0.2.x 上重跑本次更新版；范围保留了原下限是基于上述 API 复核与手机端 0.4.0
   同时声明 0.2.x/0.3.x 的先例。本次实际运行验证的是 0.3.0-rc.3。
 - 没有重启应用做冷启动测试；“断网后新建的子代理”没有单独创建验证，走的是本次已验证的
   同一个 `restrictAgent()`。持久化文件位置与写入行为保持原设计。
